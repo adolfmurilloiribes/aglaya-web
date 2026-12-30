@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aglaya.org/sitemap.xml
